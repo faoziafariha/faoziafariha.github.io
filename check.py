@@ -30,7 +30,7 @@ PAGES = sorted(
     for p in glob.glob("*.html") + glob.glob("blog/*.html")
 )
 
-SITE = "https://bountyhunter12.github.io/"
+SITE = "https://faoziafariha.github.io/"
 INDEXABLE = [p for p in PAGES if p != "404.html"]
 
 

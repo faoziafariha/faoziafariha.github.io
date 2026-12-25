@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bountyhunter12.github.io/sitemap.xml
+Sitemap: https://faoziafariha.github.io/sitemap.xml

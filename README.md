@@ -1,4 +1,4 @@
-# bountyhunter12.github.io
+# faoziafariha.github.io
 
 Personal academic website of **Faozia Fariha**, researcher at the NLP Lab,
 Chittagong University of Engineering &amp; Technology (CUET).
@@ -62,7 +62,7 @@ To publish this at `<your-username>.github.io`, create a repository with
 exactly that name, push these files to `main`, and set the canonical URL,
 `og:url`, JSON-LD `url`/`sameAs`, `robots.txt`, and `check.py`'s `SITE`
 constant to match your actual GitHub Pages URL if it differs from
-`https://bountyhunter12.github.io/`.
+`https://faoziafariha.github.io/`.
 
 ## Features worth knowing about
 

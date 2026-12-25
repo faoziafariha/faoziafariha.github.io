@@ -145,6 +145,6 @@ Do not invent credentials. Current, verified values:
 - Four publications: three 2026 SemEval/LT-EDI workshop papers plus one 2025
   IEEE conference paper. See `publications.html` for exact records
 - Email `faoziafarihaaa@gmail.com`
-- Scholar `2KRgeSgAAAAJ` &middot; GitHub `bountyhunter12` &middot; LinkedIn
+- Scholar `2KRgeSgAAAAJ` &middot; GitHub `faoziafariha` &middot; LinkedIn
   `faozia-fariha`
 - No ORCID on file; do not add an ORCID block until one exists

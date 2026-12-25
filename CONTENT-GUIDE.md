@@ -273,9 +273,9 @@ If any of these change, search and replace across all `.html` files:
 |---|---|
 | Email | `faoziafarihaaa@gmail.com` |
 | Google Scholar | `https://scholar.google.com/citations?hl=en&user=2KRgeSgAAAAJ` |
-| GitHub | `https://github.com/bountyhunter12` |
+| GitHub | `https://github.com/faoziafariha` |
 | LinkedIn | `https://www.linkedin.com/in/faozia-fariha` |
-| Site URL | `https://bountyhunter12.github.io/` |
+| Site URL | `https://faoziafariha.github.io/` |
 
 There is no ORCID on file. If one is registered later, add it as a fifth
 contact-row link on `index.html` (mirroring the Scholar/GitHub/LinkedIn
