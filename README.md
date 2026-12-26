@@ -1,7 +1,7 @@
 # faoziafariha.github.io
 
-Personal academic website of **Faozia Fariha**, researcher at the NLP Lab,
-Chittagong University of Engineering &amp; Technology (CUET).
+Personal academic website of **Faozia Fariha**, Lecturer in CSE at North East
+University Bangladesh (NEUB) and Research Intern at ELITE Research Lab.
 
 Live at <https://faoziafariha.github.io/> 
 

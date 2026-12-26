@@ -139,9 +139,11 @@ GitHub Pages only if it passes. Pages source must be set to **GitHub Actions**
 Do not invent credentials. Current, verified values:
 
 - B.Sc. CSE, Chittagong University of Engineering & Technology (CUET),
-  Jan 2022 &ndash; Jul 2026, CGPA 3.84/4.00
+  Mar 2022 &ndash; Jul 2026, CGPA 3.84/4.00
+- Lecturer, Department of CSE, North East University Bangladesh (NEUB), Sylhet,
+  Dec 2026&ndash;present
 - Research Intern, ELITE Research Lab (remote), May 2026&ndash;present
-- Graduate Research Member, NLP Lab, CUET, Jan 2025&ndash;present
+- Research Member, NLP Lab, CUET, Jan 2025&ndash;Jun 2026 (ended)
 - Four publications: three 2026 SemEval/LT-EDI workshop papers plus one 2025
   IEEE conference paper. See `publications.html` for exact records
 - Email `faoziafarihaaa@gmail.com`
